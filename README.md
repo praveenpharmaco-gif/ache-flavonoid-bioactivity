@@ -17,7 +17,7 @@ Machine learning pipeline to predict flavonoid compound bioactivity against **AC
 
 ### Option 1 — Google Colab (recommended, no setup)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveenpharmaco-gif/ache-flavonoid-bioactivity/blob/main/ache.flavmerk.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveenpharmaco-gif/Acetylcholinesterase-flavonoid-bioactivity/blob/main/ache.flavmerk.ipynb)
 
 
 ### Option 2 — Run locally
